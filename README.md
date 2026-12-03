@@ -75,6 +75,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 
 ## AI Coding Assistants
 
+- [auto](https://github.com/leondavi/auto) — Open-source CLI that runs saved AI-agent flows (Claude Code, Codex, Gemini, Copilot) with one command; completely free (MIT), no account or credit card needed.
 - [GitHub Copilot](https://github.com/features/copilot) - Free tier for individuals with limited completions.
 - [Cursor](https://cursor.com) - Free hobby tier for the AI-first code editor.
 - [Windsurf](https://windsurf.com) - Free tier AI coding assistant (formerly Codeium).
