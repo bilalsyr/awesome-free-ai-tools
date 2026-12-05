@@ -94,9 +94,9 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 
 ## Free AI APIs for Developers
 
+- [Free LLM API Hub](https://freellmapihub.com) - Open dataset (MIT) of LLM APIs with a free tier or trial credits, with limits and whether a card or phone is needed; the site and its no-auth JSON API are free, no account.
 - [System One API](https://system-one.dev/en/api) - Unified AI API / open-source SDK (`@system-one-ai/core`) for models and agents. Early OSS project (~2 GitHub stars).
 
-- [Free LLM API Hub](https://freellmapihub.com) - Open dataset (MIT) of LLM APIs with a free tier or trial credits, with limits and whether a card or phone is needed; the site and its no-auth JSON API are free, no account.
 - [Google Gemini API](https://aistudio.google.com) - Generous free tier for the Gemini models.
 - [Groq](https://groq.com) - Free tier with extremely fast LLM inference.
 - [OpenRouter](https://openrouter.ai) - Access free open-weight models through one API.
