@@ -50,6 +50,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 - [Ideogram](https://ideogram.ai) - Free tier, best-in-class text rendering inside images.
 - [Adobe Firefly](https://firefly.adobe.com) - Free tier with commercially safer outputs.
 - [AI Clothes Changer](https://aiclotheschanger.net/) — Free AI virtual try-on: upload a photo and outfit to preview new looks in-browser; free plan with daily credits, no credit card required to start.
+- [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix) — Browser-based AI cinema portrait lighting studio with an interactive before/after wipe slider and .CUBE 3D LUT export; free tier gives 2 daily portrait previews with no signup or credit card required.
 - [FaceSwap.Free](https://faceswap.free/) - Free browser face swap for photos and short GIFs with four AI models; no sign-up and no limit on swaps, results carry a small semi-transparent mark.
 - [Pollinations.ai](https://pollinations.ai) - Free AI image API, no signup required.
 - [PromptImage](https://promptimage.cloud) - Free AI image gallery + image/video generator (Freemium).
