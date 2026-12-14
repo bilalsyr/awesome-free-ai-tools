@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-37-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-38-orange.svg)]()
 
 > Free AI tools that aren't chatbots. Curated, simple, and free to use - one line per entry.
 
@@ -26,6 +26,7 @@ Search volume for "free AI tool for X" is enormous, but most lists are SEO spam.
 | [Krea](https://www.krea.ai/) | Real-time image generation while sketching |
 | [Hydrilla](https://hydrilla.ai) | Turn a prompt or photo into a 3D model, free monthly credits |
 | [Meshy](https://www.meshy.ai/pricing) | Turn text or images into 3D models, free plan with 100 credits a month and no card needed |
+| [Kairval](https://kairval.com/) | Generate images and videos across 15+ AI models in the browser - free plan with 50 credits a month, no sign-up or card needed |
 
 ## Video and Audio
 | Tool | What it does |
