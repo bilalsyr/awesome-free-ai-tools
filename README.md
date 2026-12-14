@@ -98,6 +98,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 
 - [Google Gemini API](https://aistudio.google.com) - Generous free tier for the Gemini models.
 - [Groq](https://groq.com) - Free tier with extremely fast LLM inference.
+- [Health Vietnam API & Remote MCP](https://healthvietnam.com/en/ai-agent) — Public OpenAPI 3.1 REST API (`https://healthvietnam.com/openapi.json`) and zero-auth Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) for 8-language health search and 37 clinical calculators. Completely free, no signup, API key, or credit card required.
 - [OpenRouter](https://openrouter.ai) - Access free open-weight models through one API.
 - [Mistral API](https://console.mistral.ai) - Free API key available from the Mistral console.
 - [OVHcloud AI Endpoints](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/) - Free tier, no registration for anonymous use.
