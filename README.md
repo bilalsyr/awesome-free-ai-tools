@@ -1,18 +1,19 @@
-# awesome-free-ai-tools 🤖
+# 🤖 Awesome Free AI Tools - Free AI Image, Video, Audio and Writing Tools
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Entries](https://img.shields.io/badge/entries-38-orange.svg)]()
 
-> Free AI tools that aren't chatbots. Curated, simple, and free to use - one line per entry.
+> Free AI tools: 38 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Search volume for "free AI tool for X" is enormous, but most lists are SEO spam. A clean, honest, no-card-needed list from a real person stands out - and it's the closest cousin to the free LLM APIs list.
+Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 38 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
 
 ## Contents
 - [Images](#images)
 - [Video and Audio](#video-and-audio)
 - [Writing and Study](#writing-and-study)
+- [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -66,6 +67,19 @@ Search volume for "free AI tool for X" is enormous, but most lists are SEO spam.
 | [CodaOne](https://codaone.ai/) | Free AI text detector, no account needed
 | [Cora by Canva](https://www.canva.com/canva-cora/) | AI creative assistant on Canva Free that builds editable docs, decks and social posts | 
 | [Getflow](https://www.getflow.com/pricing) | Free AI workspace to summarise PDFs, articles and videos and chat with documents, no account or card needed |
+
+## Related Lists
+
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - Permanently free LLM APIs, no credit card required
+- [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - Free online tools with no account needed
+- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing models and tools
+- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - Tools that let coding agents make and edit videos
+- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents that plan, build and ship code
+- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - Free photos, icons, fonts and illustrations
+- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - Free developer tools, no credit card required
+- [awesome-ai-diagram-tools](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools) - AI diagram tools for coding agents
+- [awesome-ai-agent-chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - AI agents inside Discord, Telegram and Slack
+- [awesome-generative-ui-for-agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - Generative UI tools for AI agents
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. The tool must have a real free tier you can use without a card. One entry per tool.
