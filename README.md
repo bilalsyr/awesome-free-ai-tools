@@ -2,12 +2,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-41-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-42-orange.svg)]()
 
-> Free AI tools: 41 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
+> Free AI tools: 42 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 41 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
+Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 42 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
 
 ## Contents
 - [Images](#images)
@@ -53,6 +53,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Clipzula](https://www.clipzula.ai/pricing) | AI clipping and content studio for YouTube, Twitch and Kick links, 10 free credits a month and no card |
 | [OpusClip](https://www.opus.pro/pricing) | Turn long videos into captioned vertical clips - free plan with 60 credits a month and no card needed, clips watermarked |
 | [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) | Free open-source MCP server that turns long videos into branded, captioned vertical shorts |
+| [Synthesia](https://www.synthesia.io/pricing) | Turn scripts into AI avatar presenter videos - free Basic plan with 10 minutes of Studio video and 500 credits a month, no card needed, watermarked | |
 
 ## Writing and Study
 
