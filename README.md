@@ -55,6 +55,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) | Free open-source MCP server that turns long videos into branded, captioned vertical shorts |
 | [Synthesia](https://www.synthesia.io/pricing) | Turn scripts into AI avatar presenter videos - free Basic plan with 10 minutes of Studio video and 500 credits a month, no card needed, watermarked | |
 | [Marly Studio](https://marly.studio) | Turns Twitch, Kick, and TikTok stream VODs into captioned vertical Shorts with AI highlight detection, 4 hours a week free with no signup |
+| [Magic Hour](https://magichour.ai/) | Browser-based AI video, image, and audio creation (image-to-video, text-to-video, lip sync, AI image/video editing) - free plan with 300 signup credits plus up to 7 daily 100-credit claims, no credit card required |
 | [ToHD](https://tohd.video/) | Free AI video upscaler that runs in your browser with no upload, no sign-up and no watermark |
 ## Writing and Study
 
