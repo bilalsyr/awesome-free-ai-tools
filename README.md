@@ -28,7 +28,6 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Hydrilla](https://hydrilla.ai) | Turn a prompt or photo into a 3D model, free monthly credits |
 | [Meshy](https://www.meshy.ai/pricing) | Turn text or images into 3D models, free plan with 100 credits a month and no card needed |
 | [Kairval](https://kairval.com/) | Generate images and videos across 15+ AI models in the browser - free plan with 50 credits a month, no sign-up or card needed |
-
 | [Offlane AI](https://offlaneai.com) | 50 free AI tools that run in your browser - background removal, upscaling, transcription and more, no account |
 ## Video and Audio
 | Tool | What it does |
@@ -56,7 +55,6 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) | Free open-source MCP server that turns long videos into branded, captioned vertical shorts |
 | [Synthesia](https://www.synthesia.io/pricing) | Turn scripts into AI avatar presenter videos - free Basic plan with 10 minutes of Studio video and 500 credits a month, no card needed, watermarked | |
 | [Marly Studio](https://marly.studio) | Turns Twitch, Kick, and TikTok stream VODs into captioned vertical Shorts with AI highlight detection, 4 hours a week free with no signup |
-
 | [ToHD](https://tohd.video/) | Free AI video upscaler that runs in your browser with no upload, no sign-up and no watermark |
 ## Writing and Study
 
