@@ -54,6 +54,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [OpusClip](https://www.opus.pro/pricing) | Turn long videos into captioned vertical clips - free plan with 60 credits a month and no card needed, clips watermarked |
 | [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) | Free open-source MCP server that turns long videos into branded, captioned vertical shorts |
 | [Synthesia](https://www.synthesia.io/pricing) | Turn scripts into AI avatar presenter videos - free Basic plan with 10 minutes of Studio video and 500 credits a month, no card needed, watermarked | |
+| [Marly Studio](https://marly.studio) | Turns Twitch, Kick, and TikTok stream VODs into captioned vertical Shorts with AI highlight detection, 4 hours a week free with no signup |
 
 ## Writing and Study
 
