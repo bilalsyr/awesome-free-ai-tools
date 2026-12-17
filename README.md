@@ -1,13 +1,13 @@
-# 🤖 Awesome Free AI Tools - Free AI Image, Video, Audio and Writing Tools
+ 🤖 Awesome Free AI Tools - Free AI Image, Video, Audio and Writing Tools
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-43-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-45-orange.svg)]()
 
-> Free AI tools: 43 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
+> Free AI tools: 45 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 43 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
+Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 45 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
 
 ## Contents
 - [Images](#images)
@@ -29,6 +29,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Meshy](https://www.meshy.ai/pricing) | Turn text or images into 3D models, free plan with 100 credits a month and no card needed |
 | [Kairval](https://kairval.com/) | Generate images and videos across 15+ AI models in the browser - free plan with 50 credits a month, no sign-up or card needed |
 
+| [Offlane AI](https://offlaneai.com) | 50 free AI tools that run in your browser - background removal, upscaling, transcription and more, no account |
 ## Video and Audio
 | Tool | What it does |
 | --- | --- |
@@ -56,6 +57,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Synthesia](https://www.synthesia.io/pricing) | Turn scripts into AI avatar presenter videos - free Basic plan with 10 minutes of Studio video and 500 credits a month, no card needed, watermarked | |
 | [Marly Studio](https://marly.studio) | Turns Twitch, Kick, and TikTok stream VODs into captioned vertical Shorts with AI highlight detection, 4 hours a week free with no signup |
 
+| [ToHD](https://tohd.video/) | Free AI video upscaler that runs in your browser with no upload, no sign-up and no watermark |
 ## Writing and Study
 
 | Tool | What it does |
