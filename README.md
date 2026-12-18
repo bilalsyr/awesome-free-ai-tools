@@ -44,6 +44,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 
 ## AI Image Generation
 
+- [Colorize Photos](https://colorize.photos) — AI colorizer for black-and-white and vintage photos. Free account: 3 photos a day without a watermark.
 - [Microsoft Designer](https://designer.microsoft.com) - Free AI image generation (Bing Image Creator), easiest start.
 - [artgen](https://artgen.net/en/tools/image-to-pixel-art) - Free AI image tools: pixel art converter, ASCII art generator, and background removal in the browser.
 - [Leonardo.ai](https://leonardo.ai) - Daily free tokens for concept art and social graphics.
