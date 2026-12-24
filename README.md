@@ -105,6 +105,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 
 ## Free AI APIs for Developers
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed, self-hosted AI API gateway in Go (Kratos) and React. It provides OpenAI- and Anthropic-compatible endpoints, upstream key-pool failover, rate limits, and prepaid usage billing. Free to self-host under the MIT license.
 - [Free LLM API Hub](https://freellmapihub.com) - Open dataset (MIT) of LLM APIs with a free tier or trial credits, with limits and whether a card or phone is needed; the site and its no-auth JSON API are free, no account.
 - [System One API](https://system-one.dev/en/api) - Unified AI API / open-source SDK (`@system-one-ai/core`) for models and agents. Early OSS project (~2 GitHub stars).
 
