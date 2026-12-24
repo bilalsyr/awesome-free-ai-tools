@@ -57,6 +57,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 - [FreeAIGenerator](https://freeaigenerator.ai) — Free AI image generator plus in-browser MP4 trimming; one free image per browser every 30 days with no account, and the trial needs no credit card.
 - [Pollinations.ai](https://pollinations.ai) - Free AI image API, no signup required.
 - [PromptImage](https://promptimage.cloud) - Free AI image gallery + image/video generator (Freemium).
+- [Reletter](https://aiedittextinimage.com/) — Edit text detected in screenshots and product photos, with free browser editing and watermarked previews. Clean exports and Pro redraws use credits.
 - [TeslaWraps](https://teslawraps.design) - Free browser Tesla Paint Shop wrap editor; core editing + PNG export free, no account.
 
 ## AI Video Creation & Editing
