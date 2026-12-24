@@ -34,6 +34,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 - [Qwen](https://chat.qwen.ai) - Free app: chat, image generation, deep research agent and voice.
 - [Mistral Le Chat](https://chat.mistral.ai) - Free European chatbot, fast and multilingual.
 - [Microsoft Copilot](https://copilot.microsoft.com) - Free with a Microsoft account, web-connected answers.
+- [Seb AI](https://sebaioffical.lovable.app) - Free browser-based assistant with separate chat, code and image-generation modes; no sign-up needed to start chatting.
 
 ## AI Search & Research
 
