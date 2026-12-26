@@ -99,6 +99,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 - [Transcribe Video: To The Text](https://video2text.ttt.so) - iOS app for video/YouTube/Vimeo/live-voice transcription with speaker split, Summarize, TXT/DOCX export; free ~5 min total + 5 MB file cap.
 - [Gamma](https://gamma.app) - Free one-time credits for AI-generated presentations and sites.
 - [HtmlDrag](https://htmldrag.com/) - Browser-based visual HTML editor with targeted AI block refinement and 100+ free web and email tools. Free visual editing and tools with no credit card; optional credit packs for AI refinement.
+- [Shuka Planet](https://shukaplanet.com/en/) - Free AI subscription price comparison and payment troubleshooting guides; browse daily prices with no account or card required.
 
 - [v0.dev](https://v0.dev) - Free tier for generating UI with AI.
 - [Bolt.new](https://bolt.new) - Free tier for building apps with AI prompts.
