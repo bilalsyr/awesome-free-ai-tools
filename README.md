@@ -39,6 +39,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 ## AI Search & Research
 
 - [DisconfirmAI](https://disconfirmai.com/en) - Investment research platform that looks for disconfirming evidence before you build conviction; public reading needs no sign-in.
+- [FreeAIFind](https://freeaifind.com/) — Curated directory of 241+ verified AI tools with genuine free tiers, no-signup trials, and no-credit-card onboarding tracked via automated anti-paywall checks. Free to browse with no account or card required.
 - [Gemini Deep Research](https://gemini.google.com) - Multi-step research agent included in Gemini's free tier.
 - [NotebookLM](https://notebooklm.google.com) - Google's free research assistant: upload sources, get summaries and study guides.
 - [Perplexity](https://www.perplexity.ai) - AI search engine with cited, real-time answers; free tier with limited Pro searches.
