@@ -38,6 +38,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 
 ## AI Search & Research
 
+- [Altworthy MCP](https://altworthy.com/agents) — Compare alternatives to Big Tech apps in an AI assistant and check who owns them. Free lookups without a key, up to 1,000 products returned per person or address daily.
 - [DisconfirmAI](https://disconfirmai.com/en) - Investment research platform that looks for disconfirming evidence before you build conviction; public reading needs no sign-in.
 - [Gemini Deep Research](https://gemini.google.com) - Multi-step research agent included in Gemini's free tier.
 - [NotebookLM](https://notebooklm.google.com) - Google's free research assistant: upload sources, get summaries and study guides.
