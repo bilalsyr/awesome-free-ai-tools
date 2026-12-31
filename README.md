@@ -71,6 +71,8 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 - [GrokVideo Studio](https://grokvideogenerator.dev) - Independent text/image-to-video via xAI Grok Imagine API (not official xAI/X). Free trial credits.
 - [RefVid](https://refvid.com/free-ai-video-generator) - Image-to-video made from 1–10 of your own reference photos of a character or product; a free account gets one 5-second clip, no card, no watermark, commercial use allowed.
 
+- [VidTidy](https://vidtidy.cn/tools/subtitle-remover) — Clean up your own or authorized videos: AI subtitle/watermark removal, HD restoration and 14 tools total; free tier gives new accounts 50 credits with no credit card, failed tasks refunded. Pricing: https://vidtidy.cn/pricing
+
 ## AI Voice & Music
 
 - [edge-tts](https://github.com/rany2/edge-tts) - Free, open-source text-to-speech via Microsoft Edge voices.
