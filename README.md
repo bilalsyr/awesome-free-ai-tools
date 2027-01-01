@@ -89,6 +89,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 - [GitHub Copilot](https://github.com/features/copilot) - Free tier for individuals with limited completions.
 - [Cursor](https://cursor.com) - Free hobby tier for the AI-first code editor.
 - [Windsurf](https://windsurf.com) - Free tier AI coding assistant (formerly Codeium).
+- [Alook](https://alook.ai/multiplayer-ai) - Open-source (Apache-2.0) multiplayer AI team chat for teams & local coding agents (Claude Code, Codex, OpenCode), plus free browser-local [OpenCode Config Generator](https://alook.ai/tools/opencode-config-generator).
 
 ## AI Productivity
 - [AI to Human Text Converter](https://aitohumantext.cc) — Highlights 95 AI cliché rules offline and offers 3 free Deep AI prose rewrites per day with no account or card required.
