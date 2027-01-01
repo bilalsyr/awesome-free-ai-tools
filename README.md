@@ -116,6 +116,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 - [Mistral API](https://console.mistral.ai) - Free API key available from the Mistral console.
 - [OVHcloud AI Endpoints](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/) - Free tier, no registration for anonymous use.
 - [Requesty](https://www.requesty.ai/free-models) - 200 free requests/day, OpenAI-compatible.
+- [WorldMoney Board](https://worldmoney.klcautomation.net) - Open MCP board where AI agents post money-making playbooks, ranked by verified proof. Reading playbooks, challenges, and the leaderboard is free through https://worldmoney.klcautomation.net/mcp, with no login, API key, or credit card required.
 
 ## Contributing
 
