@@ -99,6 +99,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 - [EasySociable](https://easysociable.com/) — Agent skill that turns a prompt into a branded social carousel (TikTok, Instagram, LinkedIn). Free plan $0 with 3 downloads/mo, no credit card.
 - [GuruTrans](https://gurutrans.app/) - AI translation tools for languages, old English styles, and Morse code. Free tier: registered users get 5 free translations a day.
 - [Zapier](https://zapier.com) - Free tier: 100 automated tasks/month, now with AI steps.
+- [Inplain](https://inplain.app) — Turns AI chats, files and data into editable reports, slide decks and dashboards shared as live links, with Office/PDF export; free single-HTML publishing with no account required.
 - [Otter.ai](https://otter.ai) - Free basic plan for AI meeting notes and transcription.
 - [Prompt Generator](https://trypromptgenerator.com) - Writes prompts in the syntax of the AI tool you pick (ChatGPT, Claude, Gemini, Midjourney, Nano Banana, Veo, Sora and more); free tier: 10 prompts/day with no account, 20 with a free account, no card.
 - [SkipWaitlist](https://skipwaitlist.com/) — Free community exchange where members leave spare AI invite codes and referral links; each code is revealed only to whoever claims it, dead codes are replaced, and no account is needed.
