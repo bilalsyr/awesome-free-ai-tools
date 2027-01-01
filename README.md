@@ -28,6 +28,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 ## AI Chatbots & Assistants
 
 - [ChatGPT](https://chat.openai.com) - Free tier with unlimited text chats on GPT-5.
+- [ChatPine](https://chatpine.com/skills) — Website FAQ chatbot with one site and 100 AI requests per month on Free.
 - [Claude](https://claude.ai) - Free tier, great for writing and long documents; limits reset periodically.
 - [Gemini](https://gemini.google.com) - Free tier includes Deep Research, image generation and Google Workspace integration.
 - [DeepSeek](https://chat.deepseek.com) - Free chat with strong reasoning models.
