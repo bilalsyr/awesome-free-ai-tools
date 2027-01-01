@@ -62,6 +62,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 - [PromptImage](https://promptimage.cloud) - Free AI image gallery + image/video generator (Freemium).
 - [Reletter](https://aiedittextinimage.com/) — Edit text detected in screenshots and product photos, with free browser editing and watermarked previews. Clean exports and Pro redraws use credits.
 - [TeslaWraps](https://teslawraps.design) - Free browser Tesla Paint Shop wrap editor; core editing + PNG export free, no account.
+- [TechPack HQ](https://techpackhq.com/) — Browser-based AI tech pack generator pairing front/back garment technical flats with deterministic XS–XXL grading formulas, A–H POM callouts, and editable BOMs. Free tier: blank Excel/PDF templates, four worked garment examples, and 1 AI flat generation per day with no login or credit card.
 
 ## AI Video Creation & Editing
 
