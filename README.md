@@ -32,8 +32,8 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 - [Claude](https://claude.ai) - Free tier, great for writing and long documents; limits reset periodically.
 - [Gemini](https://gemini.google.com) - Free tier includes Deep Research, image generation and Google Workspace integration.
 - [DeepSeek](https://chat.deepseek.com) - Free chat with strong reasoning models.
-- [Qwen](https://chat.qwen.ai) - Free app: chat, image generation, deep research agent and voice.
 - [Lille](https://github.com/Townsvilledh/free-agent) — Free, open-source (AGPL-3.0) autonomous AI agent for Android: persistent chats, tasks in a visible browser panel, encrypted backup to your own Google Drive, and a companion wallet hard-capped at USD 5 per transaction and USD 20 per day. Fully free, no card and no API key to buy; sign in with a Fluid username via WalletConnect. Free APK (currently 1.0.95) via https://bitcoin-or-nothing.pages.dev/invite
+- [Qwen](https://chat.qwen.ai) - Free app: chat, image generation, deep research agent and voice.
 - [Mistral Le Chat](https://chat.mistral.ai) - Free European chatbot, fast and multilingual.
 - [Microsoft Copilot](https://copilot.microsoft.com) - Free with a Microsoft account, web-connected answers.
 - [Seb AI](https://sebaioffical.lovable.app) - Free browser-based assistant with separate chat, code and image-generation modes; no sign-up needed to start chatting.
