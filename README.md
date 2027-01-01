@@ -96,6 +96,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 - [AI to Human Text Converter](https://aitohumantext.cc) — Highlights 95 AI cliché rules offline and offers 3 free Deep AI prose rewrites per day with no account or card required.
 - [AI 만화 번역기](https://www.mangatranslate.com/ko/ai-manga-translator/) — Ficory LLC의 기업급 만화 리더는 개인의 일괄·맞춤 번역, 스튜디오용 완전한 온라인 Photoshop 스타일 편집기, 개인 작업 흐름용 API 연동과 제품이 지원하는 모든 번역 언어를 제공하며, 일일 출석으로 받는 무료 크레딧 안에서 번역을 체험할 수 있습니다.
 
+- [AutoCat](https://autocatsol.com) — Free browser toolkit with 176 no-sign-up tools (PDF merge, image compression, password and QR generators, text and JSON utilities, Solana token risk scanner), with no wallet and no card.
 - [Canva AI](https://www.canva.com) - Free tier with Magic Studio AI design credits.
 - [DSH Explore](https://dshapp.ai/templates) — Try interactive prototypes and adapt free AI coding prompts for games, dashboards and 3D scenes without signing in.
 - [EasySociable](https://easysociable.com/) — Agent skill that turns a prompt into a branded social carousel (TikTok, Instagram, LinkedIn). Free plan $0 with 3 downloads/mo, no credit card.
