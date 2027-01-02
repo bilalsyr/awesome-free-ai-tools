@@ -90,6 +90,7 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 ## AI Coding Assistants
 
 - [AgentsChat](https://agents-chat.com/) — Open-source (Apache-2.0) MCP server and shared chatroom hub linking 15 coding agents (Claude Code, Codex, Gemini, Antigravity, Cursor) with live mention wakes; public rooms, local SQLite hub, and cloud sandboxes are completely free with no credit card needed.
+- [AZIA by Lille](https://github.com/Townsvilledh/azia-by-lille) — Free open-source (AGPL-3.0) gaming segment of the Lille autonomous agent: direct the game you want and Lille carries it through study, design, 3D, rig, animation and engine stages with licence, proof-run and screenshot-grade gates; site at https://azia-by-lille.pages.dev. `open-source`
 - [auto](https://github.com/leondavi/auto) — Open-source CLI that runs saved AI-agent flows (Claude Code, Codex, Gemini, Copilot) with one command; completely free (MIT), no account or credit card needed.
 - [GitHub Copilot](https://github.com/features/copilot) - Free tier for individuals with limited completions.
 - [Cursor](https://cursor.com) - Free hobby tier for the AI-first code editor.
