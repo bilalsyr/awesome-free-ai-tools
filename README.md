@@ -14,6 +14,8 @@
 
 Free AI tools in 2027 are better than most paid plans were in 2024. Most tools here have a **genuinely usable free tier** — no credit-card walls, no fake "free trials" that expire in 7 days. A few notable paid tools are included for comparison and are clearly marked with ![paid](https://img.shields.io/badge/paid-red); everything without that mark is free to use. Every entry notes what the free tier actually gives you.
 
+> **New in the 2027 update: tools without a genuinely usable free tier are marked with a red ![paid](https://img.shields.io/badge/paid-red) badge. This rule also applies to every tool added from now on.**
+
 ## Contents
 
 - [AI Chatbots & Assistants](#ai-chatbots--assistants)
