@@ -12,9 +12,9 @@
   <br><br>
 </div>
 
-> Curated list of the best free AI tools in 2027 — most tools have a genuinely usable free tier, no credit card required. A few notable paid tools are included for comparison and are clearly marked with 💰 `paid`.
+> Curated list of the best free AI tools in 2027 — most tools have a genuinely usable free tier, no credit card required. A few notable paid tools are included for comparison and are clearly marked with ![paid](https://img.shields.io/badge/paid-red).
 
-Free AI tools in 2027 are better than most paid plans were in 2024. Most tools here have a **genuinely usable free tier** — no credit-card walls, no fake "free trials" that expire in 7 days. A few notable paid tools are included for comparison and are clearly marked with 💰 `paid`; everything without that mark is free to use. Every entry notes what the free tier actually gives you.
+Free AI tools in 2027 are better than most paid plans were in 2024. Most tools here have a **genuinely usable free tier** — no credit-card walls, no fake "free trials" that expire in 7 days. A few notable paid tools are included for comparison and are clearly marked with ![paid](https://img.shields.io/badge/paid-red); everything without that mark is free to use. Every entry notes what the free tier actually gives you.
 
 ## Contents
 
@@ -55,14 +55,14 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 - [Microsoft Designer](https://designer.microsoft.com) - Free AI image generation (Bing Image Creator), easiest start.
 - [artgen](https://artgen.net/en/tools/image-to-pixel-art) - Free AI image tools: pixel art converter, ASCII art generator, and background removal in the browser.
 - [Leonardo.ai](https://leonardo.ai) - Daily free tokens for concept art and social graphics.
-- [Ideogram](https://ideogram.ai) - Free tier, best-in-class text rendering inside images. 💰 `paid`
+- [Ideogram](https://ideogram.ai) - Free tier, best-in-class text rendering inside images. ![paid](https://img.shields.io/badge/paid-red)
 - [Adobe Firefly](https://firefly.adobe.com) - Free tier with commercially safer outputs.
-- [AI Clothes Changer](https://aiclotheschanger.net/) — Free AI virtual try-on: upload a photo and outfit to preview new looks in-browser; free plan with daily credits, no credit card required to start. 💰 `paid`
+- [AI Clothes Changer](https://aiclotheschanger.net/) — Free AI virtual try-on: upload a photo and outfit to preview new looks in-browser; free plan with daily credits, no credit card required to start. ![paid](https://img.shields.io/badge/paid-red)
 - [BulkPicTools](https://bulkpictools.com) — Browser-based batch image editing with on-device AI (background removal, face blur, upscaling); 90+ tools free with no account or API key.
 - [FaceSwap.Free](https://faceswap.free/) - Free browser face swap for photos and short GIFs with four AI models; no sign-up and no limit on swaps, results carry a small semi-transparent mark.
 - [FreeAIGenerator](https://freeaigenerator.ai) — Free AI image generator plus in-browser MP4 trimming; one free image per browser every 30 days with no account, and the trial needs no credit card.
 - [Pollinations.ai](https://pollinations.ai) - Free AI image API, no signup required.
-- [PromptImage](https://promptimage.cloud) - Free AI image gallery + image/video generator (Freemium). 💰 `paid`
+- [PromptImage](https://promptimage.cloud) - Free AI image gallery + image/video generator (Freemium). ![paid](https://img.shields.io/badge/paid-red)
 - [Reletter](https://aiedittextinimage.com/) — Edit text detected in screenshots and product photos, with free browser editing and watermarked previews. Clean exports and Pro redraws use credits.
 - [TeslaWraps](https://teslawraps.design) - Free browser Tesla Paint Shop wrap editor; core editing + PNG export free, no account.
 - [TechPack HQ](https://techpackhq.com/) — Browser-based AI tech pack generator pairing front/back garment technical flats with deterministic XS–XXL grading formulas, A–H POM callouts, and editable BOMs. Free tier: blank Excel/PDF templates, four worked garment examples, and 1 AI flat generation per day with no login or credit card.
@@ -70,15 +70,15 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 ## AI Video Creation & Editing
 
 - [CapCut](https://www.capcut.com) - Free AI video editing: auto-captions, background removal, smart cuts.
-- [Cyanvid](https://cyanvid.com/?utm_source=bilalsyr-awesome-free-ai-tools&utm_medium=directory&utm_campaign=backlinks) - AI video generator from text or images; credit quotes before generate. 💰 `paid`
+- [Cyanvid](https://cyanvid.com/?utm_source=bilalsyr-awesome-free-ai-tools&utm_medium=directory&utm_campaign=backlinks) - AI video generator from text or images; credit quotes before generate. ![paid](https://img.shields.io/badge/paid-red)
 - [Barz Studio](https://barzvideo.com/?utm_source=bilalsyr-awesome-free-ai-tools&utm_medium=directory&utm_campaign=backlinks) - Free browser rap lyric video maker; beat-reactive captions, export 9:16 WebM.
-- [Ideoy](https://ideoy.ai) - Remake this week's meme videos with one selfie (AI image-to-video, freemium, adults only). 💰 `paid`
+- [Ideoy](https://ideoy.ai) - Remake this week's meme videos with one selfie (AI image-to-video, freemium, adults only). ![paid](https://img.shields.io/badge/paid-red)
 - [Kling](https://klingai.com) - Free tier for AI video generation.
-- [Hailuo AI](https://hailuoai.video) - Free tier video generation from MiniMax. 💰 `paid`
+- [Hailuo AI](https://hailuoai.video) - Free tier video generation from MiniMax. ![paid](https://img.shields.io/badge/paid-red)
 - [GrokVideo Studio](https://grokvideogenerator.dev) - Independent text/image-to-video via xAI Grok Imagine API (not official xAI/X). Free trial credits.
-- [RefVid](https://refvid.com/free-ai-video-generator) - Image-to-video made from 1–10 of your own reference photos of a character or product; a free account gets one 5-second clip, no card, no watermark, commercial use allowed. 💰 `paid`
+- [RefVid](https://refvid.com/free-ai-video-generator) - Image-to-video made from 1–10 of your own reference photos of a character or product; a free account gets one 5-second clip, no card, no watermark, commercial use allowed. ![paid](https://img.shields.io/badge/paid-red)
 
-- [VidTidy](https://vidtidy.cn/tools/subtitle-remover) — Clean up your own or authorized videos: AI subtitle/watermark removal, HD restoration and 14 tools total; free tier gives new accounts 50 credits with no credit card, failed tasks refunded. Pricing: https://vidtidy.cn/pricing 💰 `paid`
+- [VidTidy](https://vidtidy.cn/tools/subtitle-remover) — Clean up your own or authorized videos: AI subtitle/watermark removal, HD restoration and 14 tools total; free tier gives new accounts 50 credits with no credit card, failed tasks refunded. Pricing: https://vidtidy.cn/pricing ![paid](https://img.shields.io/badge/paid-red)
 
 ## AI Voice & Music
 
@@ -112,10 +112,10 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 - [Prompt Generator](https://trypromptgenerator.com) - Writes prompts in the syntax of the AI tool you pick (ChatGPT, Claude, Gemini, Midjourney, Nano Banana, Veo, Sora and more); free tier: 10 prompts/day with no account, 20 with a free account, no card.
 - [SkipWaitlist](https://skipwaitlist.com/) — Free community exchange where members leave spare AI invite codes and referral links; each code is revealed only to whoever claims it, dead codes are replaced, and no account is needed.
 - [Sofia](https://www.sofia-post.com/en) — Turn photos into social captions and schedule four posts per network each month for free.
-- [Transcribe Video: To The Text](https://video2text.ttt.so) - iOS app for video/YouTube/Vimeo/live-voice transcription with speaker split, Summarize, TXT/DOCX export; free ~5 min total + 5 MB file cap. 💰 `paid`
+- [Transcribe Video: To The Text](https://video2text.ttt.so) - iOS app for video/YouTube/Vimeo/live-voice transcription with speaker split, Summarize, TXT/DOCX export; free ~5 min total + 5 MB file cap. ![paid](https://img.shields.io/badge/paid-red)
 - [Gamma](https://gamma.app) - Free one-time credits for AI-generated presentations and sites.
 - [HtmlDrag](https://htmldrag.com/) - Browser-based visual HTML editor with targeted AI block refinement and 100+ free web and email tools. Free visual editing and tools with no credit card; optional credit packs for AI refinement.
-- [Shuka Planet](https://shukaplanet.com/en/) - Free AI subscription price comparison and payment troubleshooting guides; browse daily prices with no account or card required. 💰 `paid`
+- [Shuka Planet](https://shukaplanet.com/en/) - Free AI subscription price comparison and payment troubleshooting guides; browse daily prices with no account or card required. ![paid](https://img.shields.io/badge/paid-red)
 
 - [v0.dev](https://v0.dev) - Free tier for generating UI with AI.
 - [Bolt.new](https://bolt.new) - Free tier for building apps with AI prompts.
@@ -125,7 +125,7 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed, self-hosted AI API gateway in Go (Kratos) and React. It provides OpenAI- and Anthropic-compatible endpoints, upstream key-pool failover, rate limits, and prepaid usage billing. Free to self-host under the MIT license.
 - [Free LLM API Hub](https://freellmapihub.com) - Open dataset (MIT) of LLM APIs with a free tier or trial credits, with limits and whether a card or phone is needed; the site and its no-auth JSON API are free, no account.
-- [System One API](https://system-one.dev/en/api) - Unified AI API / open-source SDK (`@system-one-ai/core`) for models and agents. Early OSS project (~2 GitHub stars). 💰 `paid`
+- [System One API](https://system-one.dev/en/api) - Unified AI API / open-source SDK (`@system-one-ai/core`) for models and agents. Early OSS project (~2 GitHub stars). ![paid](https://img.shields.io/badge/paid-red)
 
 - [Google Gemini API](https://aistudio.google.com) - Generous free tier for the Gemini models.
 - [Groq](https://groq.com) - Free tier with extremely fast LLM inference.
