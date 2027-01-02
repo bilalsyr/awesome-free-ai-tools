@@ -115,6 +115,7 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 
 - [v0.dev](https://v0.dev) - Free tier for generating UI with AI.
 - [Bolt.new](https://bolt.new) - Free tier for building apps with AI prompts.
+- [BotsTest AI Lab](https://ai.botstest.com/) — Free in-browser 3D robotics and embodied-AI simulation environment with 74 MuJoCo Menagerie robots, 41 Easy/Medium/Hard RL and control tasks, and 18 VLA policy benchmarks.
 
 ## Free AI APIs for Developers
 
