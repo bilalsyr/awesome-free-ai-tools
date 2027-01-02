@@ -27,7 +27,7 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 - [AI Productivity](#ai-productivity)
 - [Free AI APIs for Developers](#free-ai-apis-for-developers)
 
-## AI Chatbots & Assistants
+## <img src="assets/icons/chat.svg" width="28" align="center"> AI Chatbots & Assistants
 
 - [ChatGPT](https://chat.openai.com) - Free tier with unlimited text chats on GPT-5.
 - [ChatPine](https://chatpine.com/skills) — Website FAQ chatbot with one site and 100 AI requests per month on Free.
@@ -40,7 +40,7 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 - [Microsoft Copilot](https://copilot.microsoft.com) - Free with a Microsoft account, web-connected answers.
 - [Seb AI](https://sebaioffical.lovable.app) - Free browser-based assistant with separate chat, code and image-generation modes; no sign-up needed to start chatting.
 
-## AI Search & Research
+## <img src="assets/icons/search.svg" width="28" align="center"> AI Search & Research
 
 - [Altworthy MCP](https://altworthy.com/agents) — Compare alternatives to Big Tech apps in an AI assistant and check who owns them. Free lookups without a key, up to 1,000 products returned per person or address daily.
 - [DisconfirmAI](https://disconfirmai.com/en) - Investment research platform that looks for disconfirming evidence before you build conviction; public reading needs no sign-in.
@@ -49,7 +49,7 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 - [NotebookLM](https://notebooklm.google.com) - Google's free research assistant: upload sources, get summaries and study guides.
 - [Perplexity](https://www.perplexity.ai) - AI search engine with cited, real-time answers; free tier with limited Pro searches.
 
-## AI Image Generation
+## <img src="assets/icons/image.svg" width="28" align="center"> AI Image Generation
 
 - [Colorize Photos](https://colorize.photos) — AI colorizer for black-and-white photos. Free tier: 3 small previews a day with a watermark, no sign-up or card. Clean file $1.69, or $4.99 for 40.
 - [Microsoft Designer](https://designer.microsoft.com) - Free AI image generation (Bing Image Creator), easiest start.
@@ -67,7 +67,7 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 - [TeslaWraps](https://teslawraps.design) - Free browser Tesla Paint Shop wrap editor; core editing + PNG export free, no account.
 - [TechPack HQ](https://techpackhq.com/) — Browser-based AI tech pack generator pairing front/back garment technical flats with deterministic XS–XXL grading formulas, A–H POM callouts, and editable BOMs. Free tier: blank Excel/PDF templates, four worked garment examples, and 1 AI flat generation per day with no login or credit card.
 
-## AI Video Creation & Editing
+## <img src="assets/icons/video.svg" width="28" align="center"> AI Video Creation & Editing
 
 - [CapCut](https://www.capcut.com) - Free AI video editing: auto-captions, background removal, smart cuts.
 - [Cyanvid](https://cyanvid.com/?utm_source=bilalsyr-awesome-free-ai-tools&utm_medium=directory&utm_campaign=backlinks) - AI video generator from text or images; credit quotes before generate. ![paid](https://img.shields.io/badge/paid-red)
@@ -80,7 +80,7 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 
 - [VidTidy](https://vidtidy.cn/tools/subtitle-remover) — Clean up your own or authorized videos: AI subtitle/watermark removal, HD restoration and 14 tools total; free tier gives new accounts 50 credits with no credit card, failed tasks refunded. Pricing: https://vidtidy.cn/pricing ![paid](https://img.shields.io/badge/paid-red)
 
-## AI Voice & Music
+## <img src="assets/icons/music.svg" width="28" align="center"> AI Voice & Music
 
 - [edge-tts](https://github.com/rany2/edge-tts) - Free, open-source text-to-speech via Microsoft Edge voices.
 - [ElevenLabs](https://elevenlabs.io) - Best AI voice generation; free tier gives ~10,000 characters/month.
@@ -88,7 +88,7 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 - [Suno](https://suno.com) - Free AI music generation with daily credit refills.
 - [TuneSplit](https://tunesplit.app/stem-splitter/) - Browser AI stem splitter and vocal remover that separates songs into vocals, drums, bass, and instrumentals; free preview tier with optional paid exports.
 
-## AI Coding Assistants
+## <img src="assets/icons/code.svg" width="28" align="center"> AI Coding Assistants
 
 - [AgentsChat](https://agents-chat.com/) — Open-source (Apache-2.0) MCP server and shared chatroom hub linking 15 coding agents (Claude Code, Codex, Gemini, Antigravity, Cursor) with live mention wakes; public rooms, local SQLite hub, and cloud sandboxes are completely free with no credit card needed.
 - [auto](https://github.com/leondavi/auto) — Open-source CLI that runs saved AI-agent flows (Claude Code, Codex, Gemini, Copilot) with one command; completely free (MIT), no account or credit card needed.
@@ -97,7 +97,7 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 - [Windsurf](https://windsurf.com) - Free tier AI coding assistant (formerly Codeium).
 - [Alook](https://alook.ai/multiplayer-ai) - Open-source (Apache-2.0) multiplayer AI team chat for teams & local coding agents (Claude Code, Codex, OpenCode), plus free browser-local [OpenCode Config Generator](https://alook.ai/tools/opencode-config-generator).
 
-## AI Productivity
+## <img src="assets/icons/productivity.svg" width="28" align="center"> AI Productivity
 - [AI to Human Text Converter](https://aitohumantext.cc) — Highlights 95 AI cliché rules offline and offers 3 free Deep AI prose rewrites per day with no account or card required.
 - [AI 만화 번역기](https://www.mangatranslate.com/ko/ai-manga-translator/) — Ficory LLC의 기업급 만화 리더는 개인의 일괄·맞춤 번역, 스튜디오용 완전한 온라인 Photoshop 스타일 편집기, 개인 작업 흐름용 API 연동과 제품이 지원하는 모든 번역 언어를 제공하며, 일일 출석으로 받는 무료 크레딧 안에서 번역을 체험할 수 있습니다.
 
@@ -122,7 +122,7 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 - [Bolt.new](https://bolt.new) - Free tier for building apps with AI prompts.
 - [BotsTest AI Lab](https://ai.botstest.com/) — Free in-browser 3D robotics and embodied-AI simulation environment with 74 MuJoCo Menagerie robots, 41 Easy/Medium/Hard RL and control tasks, and 18 VLA policy benchmarks.
 
-## Free AI APIs for Developers
+## <img src="assets/icons/api.svg" width="28" align="center"> Free AI APIs for Developers
 
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed, self-hosted AI API gateway in Go (Kratos) and React. It provides OpenAI- and Anthropic-compatible endpoints, upstream key-pool failover, rate limits, and prepaid usage billing. Free to self-host under the MIT license.
 - [Free LLM API Hub](https://freellmapihub.com) - Open dataset (MIT) of LLM APIs with a free tier or trial credits, with limits and whether a card or phone is needed; the site and its no-auth JSON API are free, no account.
