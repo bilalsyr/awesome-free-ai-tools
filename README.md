@@ -86,6 +86,7 @@ Free AI tools in 2027 are better than most paid plans were in 2024. Most tools h
 - [ElevenLabs](https://elevenlabs.io) - Best AI voice generation; free tier gives ~10,000 characters/month.
 - [QuietTake Noise Remover](https://noiseremover.site/) - Free RNNoise/WASM speech noise reduction in the browser with original/cleaned playback and 48 kHz 16-bit WAV export; each file must be 50 MB or smaller and five minutes or shorter, with no account or audio upload required.
 - [Suno](https://suno.com) - Free AI music generation with daily credit refills.
+- [TuneSplit](https://tunesplit.app/stem-splitter/) - Browser AI stem splitter and vocal remover that separates songs into vocals, drums, bass, and instrumentals; free preview tier with optional paid exports.
 
 ## AI Coding Assistants
 
