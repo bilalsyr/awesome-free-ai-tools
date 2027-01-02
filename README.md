@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="assets/logo.svg" alt="Awesome Free AI Tools logo" width="140">
+  <br>
   <img src="assets/banner.svg" alt="Awesome Free AI Tools" width="100%">
   <h1>Awesome Free AI Tools</h1>
   <br><br>
