@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="0.55" stop-color="#bfdbfe"/>
+      <stop offset="1" stop-color="#93c5fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="160" cy="110" r="220" fill="#ffffff" opacity="0.25"/>
+  <circle cx="1140" cy="540" r="260" fill="#ffffff" opacity="0.2"/>
+  <!-- logo: open box with star -->
+  <g transform="translate(512,56) scale(0.5)">
+    <rect width="512" height="512" rx="96" fill="#23234d"/>
+    <g fill="none" stroke="#ffffff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M256 300 L150 252 L150 392 L256 440 L362 392 L362 252 Z"/>
+      <path d="M256 300 L256 440"/>
+      <path d="M150 252 L256 300 L362 252"/>
+      <path d="M150 252 L104 214 L212 178 L256 212"/>
+      <path d="M362 252 L408 214 L300 178 L256 212"/>
+    </g>
+    <path d="M256 84 L268 132 L316 144 L268 156 L256 204 L244 156 L196 144 L244 132 Z" fill="#ffffff"/>
+  </g>
+  <text x="640" y="408" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="80" font-weight="bold" fill="#1e3a5f" letter-spacing="1">Awesome Free AI Tools</text>
+  <text x="640" y="468" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="33" fill="#33587f">The best free AI tools in 2027 — no credit card required</text>
+  <text x="640" y="522" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#4a6f96">Chatbots &#183; Image &#183; Video &#183; Voice &#183; Music &#183; Coding &#183; APIs</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="552" y="548" width="176" height="44" rx="22" fill="none" stroke="#e94560" stroke-width="2.5"/>
+    <text x="640" y="578" text-anchor="middle" font-size="24" font-weight="bold" fill="#c9184a">MOSTLY FREE</text>
+  </g>
+</svg>

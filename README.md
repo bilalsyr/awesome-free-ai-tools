@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Awesome Free AI Tools" width="100%">
+  <img src="assets/banner-light.svg" alt="Awesome Free AI Tools" width="100%">
   <h1>Awesome Free AI Tools</h1>
   <br><br>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
