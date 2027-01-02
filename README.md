@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/github/last-commit/bilalsyr/awesome-free-ai-tools?style=flat-square" alt="Last commit">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome">
   <br><br>
+  <img src="assets/tool-count.svg" alt="83 tools" width="360">
 </div>
 
 > Curated list of the best free AI tools in 2027 — most tools have a genuinely usable free tier, no credit card required. A few notable paid tools are included for comparison and are clearly marked with ![paid](https://img.shields.io/badge/paid-red).
